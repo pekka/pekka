@@ -4,7 +4,7 @@ Currently building mainly on Laravel and the wonderful [Filament](https://filame
 
 ## Sites
 
-- Linktree: [pekka.org](https://pekka.org)
+- Linktree: [pekka.net/linktree](https://pekka.net/linktree)
 - Portfolio & CV: [pekka.net](https://pekka.net)
 - Web Mechanic - on-demand web support: [pekka.pro](https://pekka.pro)
 - Linkedin: [@pekkagaiser](https://www.linkedin.com/in/pekkagaiser) 
