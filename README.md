@@ -5,21 +5,23 @@
 <a href="https://x.com/pekkagaiser"><img src="assets/badge-x.png" height="24" alt="Twitter / X"></a>
 <a href="https://stackoverflow.com/users/187606/pekka"><img src="assets/badge-stackoverflow.png" height="24" alt="Stack Overflow"></a>
 
-- 🚀 Just launched [Autónomotools](https://autonomotools.com)
-- Work in QM for a German advertising agency
-- [T3 Code](https://t3.codes), [Laravel](https://laravel.com) & Claude Code fanboy
-- Reachable at [pekka.net](https://pekka.net)
+- 🚀 Just launched **[Autónomotools](https://autonomotools.com)**
+- Work in **QM** for a German advertising agency
+- **[T3 Code](https://t3.codes)**, **[Laravel](https://laravel.com)** & **Claude Code** fanboy
+- Reachable at **[pekka.net](https://pekka.net)**
 
 ## Canary Islands connections
 
-You are *on Lanzarote or in the Canary Islands* and working in technology? Or you work in *organic agriculture or environmental conservation*, and are looking to use technology to further your cause, and your sales? [Let's connect!](https://pekka.net/en/connect)
+You are **on Lanzarote or in the Canary Islands** and working in technology? Or you work in **organic agriculture or environmental conservation**, and are looking to use technology to further your cause, and your sales? [Let's connect!](https://pekka.net/en/connect)
 
 ## Languages
 
-<img src="assets/lang-german.png" height="24" alt="German: native">
+<p>
+<img src="assets/lang-german.png" height="24" alt="Native German">
 <img src="assets/lang-english.png" height="24" alt="Near-native English">
 <img src="assets/lang-spanish.png" height="24" alt="Decent Spanish">
-<img src="assets/lang-finnish.png" height="24" alt="Finnish: native">
+<img src="assets/lang-finnish.png" height="24" alt="Native Finnish">
+</p>
 
 ## Off-grid office in the north of Lanzarote
 
