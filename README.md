@@ -1,4 +1,4 @@
-## I've been doing digital work in several disciplines for 25+ years: building web platforms, designing interfaces and brands, and creating marketing and storytelling strategies.
+## I build web platforms and AI workflows, design interfaces and brands, and create marketing and storytelling strategies.
 
 <a href="https://www.linkedin.com/in/pekkagaiser/"><img src="assets/badge-linkedin.png" height="24" alt="LinkedIn"></a>
 <a href="https://www.facebook.com/pekkagaiser"><img src="assets/badge-facebook.png" height="24" alt="Facebook"></a>
@@ -8,15 +8,18 @@
 - 🚀 Just launched [Autónomotools](https://autonomotools.com)
 - Work in QM for a German advertising agency
 - [T3 Code](https://t3.codes), [Laravel](https://laravel.com) & Claude Code fanboy
-- Reachable at [pekka@pekka.net](mailto:pekka@pekka.net)
+- Reachable at [pekka.net](https://pekka.net)
 
-## Canary Islands & technology
+## Canary Islands connections
 
-On Lanzarote or in the Canary Islands and working in technology?
+You are *on Lanzarote or in the Canary Islands* and working in technology? Or you work in *organic agriculture or environmental conservation*, and are looking to use technology to further your cause, and your sales? [Let's connect!](https://pekka.net/en/connect)
 
-Or working in organic agriculture or environmental conservation, and looking to use technology to further sales and/or your cause?
+## Languages
 
-[Let's connect!](https://pekka.net/en/connect)
+<img src="assets/lang-german.png" height="24" alt="German: native">
+<img src="assets/lang-english.png" height="24" alt="Near-native English">
+<img src="assets/lang-spanish.png" height="24" alt="Decent Spanish">
+<img src="assets/lang-finnish.png" height="24" alt="Finnish: native">
 
 ## Off-grid office in the north of Lanzarote
 
