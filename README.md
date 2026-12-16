@@ -26,7 +26,7 @@ You are **on Lanzarote or in the Canary Islands** and working in technology? Or 
 ## Off-grid office in the north of Lanzarote
 
 <p>
-<img width="100%" alt="The view from my office in the north of Lanzarote" src="assets/office.webp"><br>
+<img width="100%" alt="The view from my office in the north of Lanzarote" src="[assets/office.webp](https://stage.pekka.org/live/office.webp)"><br>
 <img src="assets/data-weather.png" height="24" alt="20°C, cloudy">
 <img src="assets/data-day.png" height="24" alt="2 kWh day yield">
 <img src="assets/data-month.png" height="24" alt="114 kWh month yield">
